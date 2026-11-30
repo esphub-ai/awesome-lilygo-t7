@@ -8,11 +8,12 @@ EspHub projects and firmware examples for LILYGO T7 series.
 |---|---|---|---|---|
 | `lilygo/t7-s3` | LILYGO T7-S3 | `esp32s3` | 16 MB (Quad) | Octal |
 
-## Projects
+## Projects (0)
+
+No native ESP-IDF projects yet. Arduino and UiFlow example ports are not carried in this repository; projects added here are native ESP-IDF apps that pull upstream code through FetchContent with minimal patches.
 
 | Slug | Name | Boards | EspHub Project ID |
 |---|---|---|---|
-| `blink` | T7-S3 Blink | `lilygo/t7-s3` | `1e467842-130d-43ef-be93-d309c0114fdb` |
 
 ## Local Validation & Build
 
